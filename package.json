@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "Start": "node index. Js"
+    "Start":"node index. Js"
+
   },
   "keywords": [],
   "author": "",
